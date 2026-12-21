@@ -1,0 +1,13 @@
+{
+  "session": "demo-01",
+  "platform": "macos",
+  "events": [
+    {"id": "e1", "at": "2026-01-05T09:00:00Z", "app": "files", "kind": "app_activated"},
+    {"id": "e2", "at": "2026-01-05T09:00:04Z", "app": "files", "kind": "csv_selected"},
+    {"id": "e3", "at": "2026-01-05T09:00:08Z", "app": "spreadsheet", "kind": "app_activated"},
+    {"id": "e4", "at": "2026-01-05T09:00:11Z", "app": "spreadsheet", "kind": "units_checked"},
+    {"id": "e5", "at": "2026-01-05T09:00:23Z", "app": "spreadsheet", "kind": "totals_exported"},
+    {"id": "e6", "at": "2026-01-05T09:00:26Z", "app": "files", "kind": "app_activated"},
+    {"id": "e7", "at": "2026-01-05T09:00:28Z", "app": "files", "kind": "source_copied"}
+  ]
+}

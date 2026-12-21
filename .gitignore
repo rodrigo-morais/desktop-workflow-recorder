@@ -1,0 +1,16 @@
+# Local captures, generated plans and playback output
+local/
+*.json
+*.csv
+!examples/session.json
+!examples/labels.json
+!examples/orders.csv
+!examples/next_batch.csv
+*.sqlite*
+*.db*
+*.log
+.env*
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store

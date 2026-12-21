@@ -1,0 +1,11 @@
+**
+!Dockerfile
+!workflow.py
+!playback.py
+!test_workflow.py
+!examples/
+examples/*
+!examples/session.json
+!examples/labels.json
+!examples/orders.csv
+!examples/next_batch.csv
