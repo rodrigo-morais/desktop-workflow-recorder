@@ -56,3 +56,7 @@ docker run --rm --network none --entrypoint python desktop-workflow-recorder:sta
 - Persist sessions and task markers using the [proposed SQLite schema](schema.sql). The current demo reads synthetic files and runs without a database connection.
 - Compare multiple sessions to suggest recurring task boundaries, then let users edit the graph and confirm branches.
 - Add checkpointed playback, pause and resume controls, and a per-step execution history.
+
+## License
+
+This project is available under the [MIT License](LICENSE).
